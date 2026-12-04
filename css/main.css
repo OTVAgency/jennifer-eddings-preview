@@ -1697,4 +1697,19 @@ button:focus-visible,
 .comfy-reels{margin-top:1rem}
 .comfy-reels figure{margin:0;min-width:0}
 .comfy-reels figcaption{font-size:.85rem;line-height:1.35;margin-top:.5rem;opacity:.9}
-.media-grid img[src*="jen-1524"]{object-position:center 25%}
+
+.media-grid img.media-photo-wide{
+  height:auto;
+  aspect-ratio:3/2;
+  object-fit:contain;
+  object-position:center center;
+  background:#1a1224;
+}
+.media-grid img.media-photo-portrait{
+  height:auto;
+  max-width:28rem;
+  aspect-ratio:4/5;
+  object-fit:contain;
+  object-position:center top;
+  background:#f3ece6;
+}
