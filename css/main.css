@@ -1694,3 +1694,7 @@ button:focus-visible,
 .reel-grid video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:12px;background:#000}
 #speaking .video-frame{margin-top:2rem}
 #speaking .service-grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.comfy-reels{margin-top:1rem}
+.comfy-reels figure{margin:0;min-width:0}
+.comfy-reels figcaption{font-size:.85rem;line-height:1.35;margin-top:.5rem;opacity:.9}
+.media-grid img[src*="jen-1524"]{object-position:center 25%}
