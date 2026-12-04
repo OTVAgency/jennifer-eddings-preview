@@ -1148,6 +1148,10 @@ button:focus-visible,
     order: -1;
   }
 
+  .hero-media img {
+    object-position: center top;
+  }
+
   .nav-toggle {
     display: inline-flex;
     flex-shrink: 0;
